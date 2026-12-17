@@ -18,11 +18,197 @@
       // "j k": "vim::NormalBefore"
     },
   },
+  /*
   {
     "context": "VimControl && !menu",
     "bindings": {
       ": w enter": "workspace::Save",
       ": q enter": "pane::CloseActiveItem",
+    },
+  },
+  */
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-b": "workspace::ToggleLeftDock",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "ctrl-`": "terminal_panel::Toggle",
+    },
+  },
+  {
+    "context": "Workspace || Editor",
+    "bindings": {
+      "cmd-2": "terminal_panel::Toggle",
+    },
+  },
+  {
+    "context": "Workspace || Editor",
+    "unbind": {
+      "alt-f12": "terminal_panel::Toggle",
+    },
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "cmd-0": "git_panel::ToggleFocus",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-k": "git_panel::ToggleFocus",
+    },
+  },
+  {
+    "unbind": {
+      "cmd-0": "git_panel::ToggleFocus",
+    },
+  },
+  {
+    "bindings": {
+      "cmd-3": "git_panel::Toggle",
+    },
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "cmd-7": "outline_panel::ToggleFocus",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-7": "outline_panel::ToggleFocus",
+    },
+  },
+  {
+    "context": "Dock || Workspace || OutlinePanel || ProjectPanel || CollabPanel || Terminal",
+    "bindings": {
+      "escape": "editor::ToggleFocus",
+    },
+  },
+  {
+    "context": "VimControl && !menu",
+    "unbind": {
+      "ctrl-b": "vim::PageUp",
+    },
+  },
+  {
+    "context": "vim_mode == literal",
+    "unbind": {
+      "ctrl-b": ["vim::Literal", ["ctrl-b", "\u0002"]],
+    },
+  },
+  {
+    "context": "Editor",
+    "unbind": {
+      "ctrl-b": "editor::MoveLeft",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-b %": "pane::SplitAndMoveRight",
+    },
+  },
+  {
+    "context": "Editor",
+    "bindings": {
+      "ctrl-b \"": "pane::SplitAndMoveDown",
+    },
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "cmd-k up": "pane::SplitUp",
+    },
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "cmd-k left": "pane::SplitLeft",
+    },
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "cmd-k down": "pane::SplitDown",
+    },
+  },
+  {
+    "context": "Pane",
+    "unbind": {
+      "cmd-k right": "pane::SplitRight",
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-b down": "workspace::ActivatePaneDown",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-k cmd-down": "workspace::ActivatePaneDown",
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-b left": "workspace::ActivatePaneLeft",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-k cmd-left": "workspace::ActivatePaneLeft",
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-b right": "workspace::ActivatePaneRight",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-k cmd-right": "workspace::ActivatePaneRight",
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "ctrl-b up": "workspace::ActivatePaneUp",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-k cmd-up": "workspace::ActivatePaneUp",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-4": ["workspace::ActivatePane", 3],
+    },
+  },
+  {
+    "context": "Workspace",
+    "bindings": {
+      "cmd-4": "agent::ToggleFocus",
+    },
+  },
+  {
+    "context": "Workspace",
+    "unbind": {
+      "cmd-?": "agent::ToggleFocus",
     },
   },
 ]

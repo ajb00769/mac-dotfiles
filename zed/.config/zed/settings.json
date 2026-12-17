@@ -7,7 +7,35 @@
 // custom settings, run `zed: open default settings` from the
 // command palette (cmd-shift-p / ctrl-shift-p)
 {
+  "show_edit_predictions": false,
+  "outline_panel": {
+    "dock": "left",
+  },
+  "collaboration_panel": {
+    "dock": "left",
+  },
+  "agent_ui_font_size": 15.0,
+  "soft_wrap": "editor_width",
+  "auto_update": false,
+  "agent_servers": {
+    "claude-acp": {
+      "default_config_options": {
+        "model": "claude-opus-4-8",
+        "effort": "xhigh",
+        "mode": "auto",
+      },
+      "favorite_config_option_values": {
+        "model": ["opus", "claude-opus-4-8"],
+      },
+      "type": "registry",
+    },
+  },
   "agent": {
+    "thinking_display": "always_collapsed",
+    "tool_permissions": { "default": "allow" },
+    "expand_edit_card": false,
+    "expand_terminal_card": false,
+    "dock": "right",
     "default_profile": "ask",
     "default_model": {
       "provider": "anthropic",
@@ -16,6 +44,14 @@
     },
     "favorite_models": [],
     "model_parameters": [],
+  },
+  "terminal": {
+    "flexible": true,
+    "shell": {
+      "program": "/bin/zsh",
+    },
+    "font_family": "Liga SFMono Nerd Font",
+    "font_size": 12,
   },
   "git_panel": {
     "dock": "left",
@@ -30,21 +66,19 @@
   "vim_mode": true,
   "base_keymap": "JetBrains",
   "icon_theme": "Catppuccin Mocha",
-  "ui_font_size": 16,
-  "buffer_font_size": 13,
+  "ui_font_size": 16.0,
+  "buffer_font_size": 13.0,
   "buffer_font_features": {
     "calt": true,
   },
   "format_on_save": "on",
-  "edit_predictions": {
-    "provider": "none",
-  },
   "toolbar": {
     "breadcrumbs": false,
     "quick_actions": false,
     "selections_menu": false,
   },
   "project_panel": {
+    "dock": "left",
     "entry_spacing": "standard",
   },
   "git": {
